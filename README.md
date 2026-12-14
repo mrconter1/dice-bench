@@ -10,7 +10,7 @@ As AI systems increasingly match or exceed human performance on traditional benc
 
 DiceBench is a novel benchmark designed to evaluate AI systems beyond human-level performance. It consists of a private evaluation set of 100 videos and a public dataset of 10 videos, each showing a die being rolled and cutting approximately one second before it comes to rest.
 
-[![Website](https://img.shields.io/badge/Website-dicebench.vercel.app-blue)](https://dicebench.vercel.app)
+[![Website](https://img.shields.io/badge/Website-dice--bench.vercel.app-blue)](https://dice-bench.vercel.app)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 ## Public Dataset
@@ -70,7 +70,7 @@ The private evaluation set is kept secure to maintain benchmark integrity. Resea
   author = {Lindahl, Rasmus},
   year = {2024},
   publisher = {becose},
-  url = {https://dicebench.vercel.app},
+  url = {https://dice-bench.vercel.app},
   note = {AI consultancy specializing in advanced machine learning solutions}
 }
 ```
